@@ -7,7 +7,6 @@ import sanctumLogo from "./assets/WhatsApp Image 2026-11-22 at 8.21.34 PM.jpeg";
 import sanctumMark from "./assets/sanctum-mark.png";
 import seniorCompanionship from "./assets/WhatsApp Image 2026-11-22 at 8.15.17 PM.jpeg";
 import seniorClinicalCare from "./assets/services-clinical-care.png";
-import heroNurseElderlyCare from "./assets/hero-nurse-elderly-care.png";
 import aboutDoctorFamily from "./assets/d5f70b17-380d-48e3-9dd7-83046ef6857d.jpg";
 import drSagarMore from "./assets/dr-sagar-more-CpS74XY0.jpeg";
 import sanctumCareCard from "./assets/sanctum-care-card-BplwzVLi.png";
@@ -278,6 +277,10 @@ function App() {
 
      <div className="absolute -left-32 bottom-0 h-96 w-96 rounded-full bg-[#006b52]/10 blur-3xl" />
 
+     <div className="hero-butterfly hero-butterfly-one" aria-hidden="true"><svg viewBox="0 0 64 56" fill="none"><path className="butterfly-wing-a" d="M31 27C23 10 9 7 7 15c-2 7 6 13 21 15-12 0-19 5-17 11 3 8 14 4 21-8Z"/><path className="butterfly-wing-b" d="M33 27C41 10 55 7 57 15c2 7-6 13-21 15 12 0 19 5 17 11-3 8-14 4-21-8Z"/><path d="M32 22v18m0-17c-4-7-8-8-10-8m10 8c4-7 8-8 10-8" stroke="#365944" strokeWidth="2" strokeLinecap="round"/><circle cx="32" cy="29" r="2" fill="#fff9e9"/></svg></div>
+
+     <div className="hero-butterfly hero-butterfly-two" aria-hidden="true"><svg viewBox="0 0 64 56" fill="none"><path className="butterfly-wing-a" d="M31 27C23 10 9 7 7 15c-2 7 6 13 21 15-12 0-19 5-17 11 3 8 14 4 21-8Z"/><path className="butterfly-wing-b" d="M33 27C41 10 55 7 57 15c2 7-6 13-21 15 12 0 19 5 17 11-3 8-14 4-21-8Z"/><path d="M32 22v18m0-17c-4-7-8-8-10-8m10 8c4-7 8-8 10-8" stroke="#365944" strokeWidth="2" strokeLinecap="round"/><circle cx="32" cy="29" r="2" fill="#fff9e9"/></svg></div>
+
      <div className="hero-inner mx-auto grid max-w-7xl items-center gap-6 px-5 py-3 lg:grid-cols-[1.05fr_.95fr] lg:gap-7 lg:px-8 lg:py-0">
 
       <div className="reveal">
@@ -300,9 +303,11 @@ function App() {
 
 
 
-      <figure className="hero-care-photo reveal" style={{animationDelay:'.12s'}}>
-       <img src={seniorCompanionship} alt="A doctor checking in with an older couple at home" />
-      </figure>
+      <div className="hero-wheel-panel reveal" style={{animationDelay:'.12s'}} aria-label="SANCTuM care model">
+       <div className="hero-wheel-heading"><span>SANCTuM CARE MODEL</span><HeartPulse size={23}/></div>
+       <CareOrbit />
+       <div className="hero-wheel-pillars">{[[HeartHandshake,'Companionship'],[Stethoscope,'Clinical care'],[Globe2,'Family connection'],[ShieldCheck,'Safety']].map(([Icon,label])=><div className="hero-wheel-pillar" key={label}><span className="hero-wheel-pillar-icon"><Icon size={20}/></span><span className="hero-wheel-pillar-copy"><strong>{label}</strong></span></div>)}</div>
+      </div>
 
      </div>
 
