@@ -73,10 +73,10 @@ const overseas = [
 
 
 const services = [
- { icon: Stethoscope, title: 'Doctor Visits & Nursing Care', text: 'Doctor visits and nursing support coordinated around each seniorâ€™s care needs.', image: servicePhoto01, imageAlt: 'An Indian doctor visits an older adult at home' },
+ { icon: Stethoscope, title: 'Doctor Visits & Nursing Care', text: 'Doctor visits and nursing support coordinated around each senior’s care needs.', image: servicePhoto01, imageAlt: 'An Indian doctor visits an older adult at home' },
  { icon: Activity, title: 'Physiotherapy & Rehabilitation', text: 'Physiotherapy and rehabilitation support to help older adults work toward their mobility goals.', image: servicePhoto02, imageAlt: 'An Indian physiotherapist supports an older adult with mobility exercises' },
  { icon: HeartPulse, title: 'Post-Hospitalisation Support', text: 'Coordinated support for the transition home after a hospital stay.', image: servicePhoto03, imageAlt: 'An Indian nurse helps an older adult settle at home after a hospital stay' },
- { icon: ShieldCheck, title: 'Chronic Disease Monitoring', text: 'Ongoing health monitoring and communication with the care team and family.', image: servicePhoto04, imageAlt: 'An Indian nurse checks an older adultâ€™s blood pressure at home' },
+ { icon: ShieldCheck, title: 'Chronic Disease Monitoring', text: 'Ongoing health monitoring and communication with the care team and family.', image: servicePhoto04, imageAlt: 'An Indian nurse checks an older adult’s blood pressure at home' },
  { icon: CalendarCheck, title: 'Medicines & Tests', text: 'Help coordinating medicines and laboratory tests with the family and care team.', image: servicePhoto05, imageAlt: 'An Indian care professional reviews medicines with an older adult' },
  { icon: Phone, title: 'Emergency Support', text: 'Clear communication and coordination to help families respond when urgent needs arise.', image: servicePhoto06, imageAlt: 'An Indian doctor provides urgent home care to an older adult' },
  { icon: HeartHandshake, title: 'Sneha Bandhu Companionship', text: 'Dedicated companions focus on human connection, active listening and meaningful conversations.', image: servicePhoto07, imageAlt: 'An Indian caregiver shares a friendly moment with an older couple at home' },
@@ -86,7 +86,7 @@ const services = [
 
 
 const plans = [
- { name: 'Nilgiri', tone: 'Basic Support', text: 'Regular care coordination and support shaped around each seniorâ€™s needs.', perks: ['Doctor visits and check-ins', 'Care coordination', 'Family communication'], image: planPhoto01 },
+ { name: 'Nilgiri', tone: 'Basic Support', text: 'Regular care coordination and support shaped around each senior’s needs.', perks: ['Doctor visits and check-ins', 'Care coordination', 'Family communication'], image: planPhoto01 },
  { name: 'Vindhyachal', tone: 'Enhanced Care', text: 'A welcoming home-care pathway with companionship and ongoing support.', perks: ['Companionship', 'Care follow-through', 'Family updates'], image: planPhoto02 },
  { name: 'Sahyadri', tone: 'Comprehensive Care', text: 'Coordinated clinical and home support for changing care requirements.', perks: ['Doctor coordination', 'Nursing support', 'Family updates'], image: planPhoto03 },
  { name: 'Himalaya', tone: 'Intensive Care', text: 'A more involved care pathway coordinated with the senior and family.', perks: ['Coordinated care', 'Health monitoring', 'Family communication'], image: planPhoto04 },
@@ -317,7 +317,7 @@ function App() {
      <section className="home-proof-strip" aria-label="SANCTuM care approach"><div className="mx-auto grid max-w-7xl grid-cols-2 gap-3 px-5 py-5 sm:grid-cols-4 lg:px-8">{[[HeartHandshake,'Companionship'],[Stethoscope,'Clinical care'],[Globe2,'Family connection'],[ShieldCheck,'Dignified safety']].map(([Icon,label])=><div key={label} className="proof-chip"><Icon size={18}/><span>{label}</span></div>)}</div></section>
 
      <section className="home-discover home-services-section"><div className="mx-auto max-w-7xl px-5 lg:px-8">
-      <div className="home-section-heading"><div><Eyebrow>Care, connected</Eyebrow><h2 className="mt-4 max-w-2xl font-display text-3xl font-semibold leading-tight text-[#004c3b] sm:text-4xl">Thoughtful support for every part of the care journey.</h2><p className="home-section-intro">Doctor visits, nursing, rehabilitation and companionshipâ€”coordinated around each senior and their family.</p></div><button onClick={()=>navigateTo('services')} className="home-text-link">Explore our services <ArrowRight size={17}/></button></div>
+      <div className="home-section-heading"><div><Eyebrow>Care, connected</Eyebrow><h2 className="mt-4 max-w-2xl font-display text-3xl font-semibold leading-tight text-[#004c3b] sm:text-4xl">Thoughtful support for every part of the care journey.</h2><p className="home-section-intro">Doctor visits, nursing, rehabilitation and companionship—coordinated around each senior and their family.</p></div><button onClick={()=>navigateTo('services')} className="home-text-link">Explore our services <ArrowRight size={17}/></button></div>
       <div className="home-service-editorial mt-10">
        <figure className="home-service-feature-photo"><img src={serviceCareReference} alt="An Indian caregiver sharing a warm moment with an older woman at home"/><figcaption><span>Care, close to home</span><small>The LivaRo Way</small></figcaption></figure>
        <div className="home-service-index">{services.slice(0,4).map(({icon:Icon,title,text},i)=><button key={title} onClick={()=>navigateTo('services')} className="home-service-row"><span className="home-service-row-number">0{i+1}</span><span className="home-service-row-icon"><Icon size={19}/></span><span className="home-service-row-copy"><strong>{title}</strong><small>{text}</small></span><ArrowRight className="home-service-row-arrow" size={18}/></button>)}</div>
@@ -390,13 +390,13 @@ function App() {
        <div className="about-team-intro scroll-reveal">
         <Eyebrow>People at the heart of care</Eyebrow>
         <h2>Many skills.<br/><em>One circle of care.</em></h2>
-        <p>Different roles work together around each seniorâ€”from clinical guidance and recovery to the everyday reassurance of a trusted companion.</p>
+        <p>Different roles work together around each senior—from clinical guidance and recovery to the everyday reassurance of a trusted companion.</p>
        </div>
        <div className="about-team-list">
         {[
-         ['Leadership & coordination', 'Founder Director Â· Clinical Coordinator'],
-         ['Doctors & clinical care', 'Consultant Doctors Â· RMO Doctors Â· Sisters Â· Ward Boys Â· Physiotherapists'],
-         ['Companionship', 'Sneha Bandhu â€” Our Strength'],
+         ['Leadership & coordination', 'Founder Director · Clinical Coordinator'],
+         ['Doctors & clinical care', 'Consultant Doctors · RMO Doctors · Sisters · Ward Boys · Physiotherapists'],
+         ['Companionship', 'Sneha Bandhu — Our Strength'],
         ].map(([team,roles],i)=><div className="about-team-row scroll-reveal" key={team}><span className="about-team-number">0{i+1}</span><div><h3>{team}</h3><p>{roles}</p></div><ArrowRight size={18}/></div>)}
         <button className="clinic-card-trigger" onClick={()=>setShowClinicCard(true)} aria-haspopup="dialog">
          <span><strong>Doctor &amp; clinic card</strong><small>View the full card and contact details</small></span>
@@ -423,7 +423,7 @@ function App() {
 
       <div className="services-intro">
 
-       <div className="max-w-3xl"><Eyebrow>Our Services</Eyebrow><h1 className="mt-4 font-display text-4xl font-semibold text-[#004c3b] sm:text-5xl">Care that covers the person, the home and the family.</h1><p className="mt-5 leading-7 text-slate-600">SANCTuM brings doctor visits, nursing, rehabilitation, family connection and emotional support together in one care experience. This is lifetime companionship beyond basic healthcareâ€”supporting independence, dignity and peace of mind at home.</p></div>
+       <div className="max-w-3xl"><Eyebrow>Our Services</Eyebrow><h1 className="mt-4 font-display text-4xl font-semibold text-[#004c3b] sm:text-5xl">Care that covers the person, the home and the family.</h1><p className="mt-5 leading-7 text-slate-600">SANCTuM brings doctor visits, nursing, rehabilitation, family connection and emotional support together in one care experience. This is lifetime companionship beyond basic healthcare—supporting independence, dignity and peace of mind at home.</p></div>
 
        <figure className="service-photo">
 
@@ -467,7 +467,7 @@ function App() {
     {activePage === 'services' && <section className="bg-[#f4f8f2] py-14">
      <div className="mx-auto max-w-7xl px-5 lg:px-8">
       <Eyebrow>Flexible Mountain-Based Care Pathways</Eyebrow>
-      <p className="mt-4 max-w-3xl leading-7 text-slate-600">Support can be adapted to a personâ€™s clinical and wellness needs over time, in discussion with the senior and family.</p>
+      <p className="mt-4 max-w-3xl leading-7 text-slate-600">Support can be adapted to a person’s clinical and wellness needs over time, in discussion with the senior and family.</p>
       <div className="mountain-pathway-list mt-7">{['Wellness Ascent', 'Recovery Summit', 'Chronic Management', 'Palliative Peak', 'Cognitive Climb', 'Vitality Range'].map((item,i)=><span key={item} className="mountain-pathway-item"><small>0{i+1}</small>{item}</span>)}</div>
      </div>
     </section>}
@@ -496,7 +496,7 @@ function App() {
       <Eyebrow>Flexible Care Plans</Eyebrow>
       <h2 className="mt-4 font-display text-3xl font-semibold text-[#004c3b] sm:text-4xl">Because every senior is unique.</h2>
       <p className="mt-4 max-w-3xl leading-7 text-slate-600">Choose a visit rhythm that fits the person and family. Plans can be discussed and customized with the SANCTuM team.</p>
-      <div className="care-frequency-list mt-8">{['Regular visits (daily / alternate day)', 'Weekly visits (1â€“2 times per week)', 'Periodic visits (2 per month)', 'Custom plan for you'].map((item,i)=><div key={item} className="care-frequency-row"><span>0{i+1}</span><h3>{item}</h3><ArrowRight size={17}/></div>)}</div>
+      <div className="care-frequency-list mt-8">{['Regular visits (daily / alternate day)', 'Weekly visits (1–2 times per week)', 'Periodic visits (2 per month)', 'Custom plan for you'].map((item,i)=><div key={item} className="care-frequency-row"><span>0{i+1}</span><h3>{item}</h3><ArrowRight size={17}/></div>)}</div>
      </div>
     </section>}
 
@@ -531,11 +531,11 @@ function App() {
 
      <div className="scroll-reveal mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-[1fr_.85fr] lg:px-8">
 
-      <div><Eyebrow light>Start a Conversation</Eyebrow><h1 className="mt-4 font-display text-4xl font-semibold sm:text-5xl">Start a Conversation. Let&apos;s Make Care Feel Closer.</h1><p className="mt-5 max-w-xl leading-7 text-slate-600">When children live miles away, parents still deserve dependable care, compassionate companionship, and the reassurance that someone trustworthy is nearby.<br/><br/>SANCTuM â€” The LivaRo Way brings healthcare support, recovery assistance, family connectivity, and dignified ageing closer to home.</p>
+      <div><Eyebrow light>Start a Conversation</Eyebrow><h1 className="mt-4 font-display text-4xl font-semibold sm:text-5xl">Start a Conversation. Let&apos;s Make Care Feel Closer.</h1><p className="mt-5 max-w-xl leading-7 text-slate-600">When children live miles away, parents still deserve dependable care, compassionate companionship, and the reassurance that someone trustworthy is nearby.<br/><br/>SANCTuM — The LivaRo Way brings healthcare support, recovery assistance, family connectivity, and dignified ageing closer to home.</p>
 
        <div className="contact-directory mt-9">{office.map((x,i)=><div key={x.phone} className="contact-directory-row"><span className="contact-person-index">0{i+1}</span><div className="contact-person-details"><strong>{x.name}</strong><span>Mobile: <a href={`tel:+91${x.phone}`}>{x.phone}</a></span></div><div className="contact-directory-actions"><a href={`tel:+91${x.phone}`} aria-label={`Call ${x.name}`} className="contact-action"><Phone size={16}/><span>Call</span></a><a href={`https://wa.me/91${x.phone}`} target="_blank" rel="noreferrer" aria-label={`WhatsApp ${x.name}`} className="contact-action whatsapp-action"><MessageCircle size={16}/><span>WhatsApp</span></a></div></div>)}</div>
 
-       <div className="contact-address-block mt-7"><div className="flex gap-3"><MapPin className="mt-1 shrink-0 text-[#d4b06a]" size={20}/><div className="text-sm leading-6 text-white/75"><strong className="text-white">SANCTuM â€” Shriniwas Healthcare Clinic</strong><br/>Anuram Apartment, Kathe Galli â€“ Mumbai Naka Link Road,<br/>Opp. Atal Bihari Vajpayee School, Bankar Chowk,<br/>Dwarka, Nashik, Maharashtra 422011</div></div><a href="mailto:care@snehbandhu.in" className="mt-4 flex items-center gap-3 text-sm font-semibold text-[#d4b06a]"><Mail size={17}/> care@snehbandhu.in</a></div>
+       <div className="contact-address-block mt-7"><div className="flex gap-3"><MapPin className="mt-1 shrink-0 text-[#d4b06a]" size={20}/><div className="text-sm leading-6 text-white/75"><strong className="text-white">SANCTuM — Shriniwas Healthcare Clinic</strong><br/>Anuram Apartment, Kathe Galli – Mumbai Naka Link Road,<br/>Opp. Atal Bihari Vajpayee School, Bankar Chowk,<br/>Dwarka, Nashik, Maharashtra 422011</div></div><a href="mailto:care@snehbandhu.in" className="mt-4 flex items-center gap-3 text-sm font-semibold text-[#d4b06a]"><Mail size={17}/> care@snehbandhu.in</a></div>
 
       </div>
 
@@ -547,15 +547,15 @@ function App() {
 
     {activePage === 'contact' && <section className="survey-section">
      <div className="mx-auto max-w-5xl px-5 lg:px-8">
-      <div className="survey-heading"><Eyebrow>Share your perspective</Eyebrow><h2>Weâ€™d value your feedback.</h2><p>Complete the SANCTuM survey below.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfYDlYkZ4p11K8ug73M1VXWl0XAnlRcnBk6UtpuNgBGs_IXrw/viewform" target="_blank" rel="noreferrer">Open survey in a new tab <ArrowRight size={16}/></a></div>
-      <div className="survey-frame-wrap"><iframe title="SANCTuM survey form" src="https://docs.google.com/forms/d/e/1FAIpQLSfYDlYkZ4p11K8ug73M1VXWl0XAnlRcnBk6UtpuNgBGs_IXrw/viewform?embedded=true" loading="lazy">Loading surveyâ€¦</iframe></div>
+      <div className="survey-heading"><Eyebrow>Share your perspective</Eyebrow><h2>We’d value your feedback.</h2><p>Complete the SANCTuM survey below.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfYDlYkZ4p11K8ug73M1VXWl0XAnlRcnBk6UtpuNgBGs_IXrw/viewform" target="_blank" rel="noreferrer">Open survey in a new tab <ArrowRight size={16}/></a></div>
+      <div className="survey-frame-wrap"><iframe title="SANCTuM survey form" src="https://docs.google.com/forms/d/e/1FAIpQLSfYDlYkZ4p11K8ug73M1VXWl0XAnlRcnBk6UtpuNgBGs_IXrw/viewform?embedded=true" loading="lazy">Loading survey…</iframe></div>
      </div>
     </section>}
 
     {activePage === 'contact' && <section className="family-connect-section bg-[#fbf8f1] py-16"><div className="mx-auto max-w-7xl px-5 lg:px-8"><div className="family-connect-layout grid gap-8 lg:grid-cols-[1.2fr_.8fr]"><div><Eyebrow>Family Connect</Eyebrow><h2 className="mt-3 font-display text-3xl font-semibold text-[#004c3b]">A family network that reaches across borders.</h2><p className="mt-4 max-w-2xl text-sm leading-6 text-slate-600">Regular communication helps families remain part of the care journey even when they cannot be physically present.</p><div className="family-contact-list mt-6">{overseas.map((x,i)=><a key={x.name} href={`tel:${x.phone.replace(/[^+\d]/g,'')}`} className="family-contact-row"><span className="family-contact-index">0{i+1}</span><span className="family-contact-flag">{x.flag}</span><span className="family-contact-person"><strong>{x.name}</strong><small>{x.phone}</small></span><ArrowRight size={17}/></a>)}</div></div><div className="network-panel rounded-3xl p-7"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#d4b06a]/20 text-[#d4b06a]"><Globe2 size={24}/></div><h3 className="mt-6 font-display text-2xl font-semibold text-white">Care Beyond Distance</h3><p className="mt-3 text-sm leading-6 text-white/65">Family updates, health reports and timely communication help families stay connected.</p><div className="mt-7 space-y-3"><MiniLine icon={MessageCircle} text="WhatsApp health reports"/><MiniLine icon={HeartPulse} text="Video updates"/><MiniLine icon={ShieldCheck} text="Emergency communication"/></div></div></div></div></section>}
 
     {activePage === 'contact' && <section className="faq-section bg-white py-16"><div className="mx-auto max-w-4xl px-5 lg:px-8"><div className="text-center"><Eyebrow>Common Questions</Eyebrow><h2 className="mt-3 font-display text-3xl font-semibold text-[#004c3b]">A few things families ask.</h2></div><div className="faq-list mt-8">{[
-     ['Where is the clinic located?','SANCTuM â€” Shriniwas Healthcare Clinic is located at Anuram Apartment, Kathe Galli â€“ Mumbai Naka Link Road, opposite Atal Bihari Vajpayee School, Bankar Chowk, Dwarka, Nashik, Maharashtra 422011.'],
+     ['Where is the clinic located?','SANCTuM — Shriniwas Healthcare Clinic is located at Anuram Apartment, Kathe Galli – Mumbai Naka Link Road, opposite Atal Bihari Vajpayee School, Bankar Chowk, Dwarka, Nashik, Maharashtra 422011.'],
      ['Can children living abroad stay updated?','Family updates and health reports help children stay connected to the care journey.'],
      ['How often can visits be arranged?','Visit options include daily or alternate-day visits, weekly visits, two visits per month, or a custom plan. Contact the team to discuss current availability.'],
      ['What support can SANCTuM coordinate?','Support may include doctor visits, nursing, physiotherapy, laboratory coordination, emergency support, recovery assistance and companionship.']
@@ -572,7 +572,7 @@ function App() {
 
 
 
-   <footer className="px-5 py-10"><div className="mx-auto flex max-w-7xl flex-col gap-7 lg:flex-row lg:items-center lg:justify-between lg:px-8"><button onClick={()=>navigateTo('home')} className="flex items-center gap-3 text-left"><img src={sanctumMark} alt="" className="nav-logo"/><div><div className="font-display text-lg text-[#004c3b]">SANCTuM</div><div className="text-xs tracking-[.18em] text-slate-600">THE LIVARO WAY</div></div></button><div className="flex flex-wrap gap-x-6 gap-y-2 text-sm"><a href="tel:+919423571673" className="hover:text-[#006b52]">9423571673</a><a href="mailto:care@snehbandhu.in" className="hover:text-[#006b52]">care@snehbandhu.in</a><button onClick={()=>navigateTo('contact')} className="hover:text-[#006b52]">Contact</button></div><div className="text-xs text-slate-500"><div>Â© {new Date().getFullYear()} SANCTuM. The LivaRo Way.</div><div className="mt-1">Together for a healthier, happier tomorrow.</div></div></div></footer>
+   <footer className="px-5 py-10"><div className="mx-auto flex max-w-7xl flex-col gap-7 lg:flex-row lg:items-center lg:justify-between lg:px-8"><button onClick={()=>navigateTo('home')} className="flex items-center gap-3 text-left"><img src={sanctumMark} alt="" className="nav-logo"/><div><div className="font-display text-lg text-[#004c3b]">SANCTuM</div><div className="text-xs tracking-[.18em] text-slate-600">THE LIVARO WAY</div></div></button><div className="flex flex-wrap gap-x-6 gap-y-2 text-sm"><a href="tel:+919423571673" className="hover:text-[#006b52]">9423571673</a><a href="mailto:care@snehbandhu.in" className="hover:text-[#006b52]">care@snehbandhu.in</a><button onClick={()=>navigateTo('contact')} className="hover:text-[#006b52]">Contact</button></div><div className="text-xs text-slate-500"><div>© {new Date().getFullYear()} SANCTuM. The LivaRo Way.</div><div className="mt-1">Together for a healthier, happier tomorrow.</div></div></div></footer>
 
   </div>
 
