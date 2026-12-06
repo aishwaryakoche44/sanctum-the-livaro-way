@@ -417,18 +417,6 @@ function App() {
         </article>
        </div>
 
-       <div className="sanctum-story-pair sanctum-story-mission-vision">
-        <article className="sanctum-story-statement scroll-reveal">
-         <span className="sanctum-story-label">Our mission</span>
-         <h3>Care that preserves dignity and independence.</h3>
-         <p>To extend compassionate, evidence-based, holistic healthcare beyond hospital walls, preserving dignity, independence and quality of life through professional medical care, rehabilitation, companionship and family-centred support at home.</p>
-        </article>
-        <article className="sanctum-story-statement sanctum-story-vision scroll-reveal">
-         <span className="sanctum-story-label">Our vision</span>
-         <h3>A world where every home receives compassionate care.</h3>
-         <p>A world where no elder feels abandoned, no patient feels helpless, no family feels alone, and every home receives compassionate, dignified and professional care.</p>
-        </article>
-       </div>
       </div>
      </section>
 
@@ -451,14 +439,18 @@ function App() {
       <div className="about-purpose-inner mx-auto grid max-w-7xl gap-5 px-5 lg:grid-cols-[1.25fr_.75fr] lg:px-8">
        <article className="about-mission-panel scroll-reveal">
         <Eyebrow light>Our mission</Eyebrow>
-        <h2>To redefine elderly care through comprehensive, compassionate and continuous healthcare that extends beyond hospital walls, integrating physical, mental, emotional, social and spiritual well-being while preserving the dignity, individuality and quality of life of every senior citizen.</h2>
-        <div className="about-mission-footer"><span>01</span><span>Clinical expertise, with a human touch</span></div>
+        <div className="about-mission-copy">
+         <h2>Care that preserves dignity and independence.</h2>
+         <p>To extend compassionate, evidence-based, holistic healthcare beyond hospital walls, preserving dignity, independence and quality of life through professional medical care, rehabilitation, companionship and family-centred support at home.</p>
+        </div>
+        <div className="about-card-bottom-ornament mission-ornament" aria-hidden="true"><span><HeartHandshake size={16}/></span></div>
        </article>
        <article className="about-vision-panel scroll-reveal">
         <div className="about-vision-orbit" aria-hidden="true"><span><HeartPulse size={27}/></span></div>
         <Eyebrow>Our vision</Eyebrow>
-        <h2>To create a world where every elderly individual experiences dignified ageing, compassionate care, emotional security and meaningful companionship — living with independence, respect and purpose in the comfort of their own home.</h2>
-        <p></p>
+        <h2>A world where every home receives compassionate care.</h2>
+        <p>A world where no elder feels abandoned, no patient feels helpless, no family feels alone, and every home receives compassionate, dignified and professional care.</p>
+        <div className="about-card-bottom-ornament vision-ornament" aria-hidden="true"><span><Sparkles size={16}/></span></div>
        </article>
       </div>
       <div className="about-principles-strip mx-auto grid max-w-7xl gap-6 px-5 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">

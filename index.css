@@ -383,16 +383,16 @@ footer { border-top:1px solid rgba(33,70,56,.1); background:#f2f2ec; }
 .philosophy-belief p { margin-top:9px; color:#4f5f54; font-size:14px; line-height:1.7; }
 .about-purpose-inner { align-items:stretch; grid-template-columns:1fr 1fr; }
 .about-mission-panel,.about-vision-panel { position:relative; overflow:hidden; min-height:355px; border-radius:20px; padding:clamp(22px,3vw,38px); }
-.about-mission-panel { display:flex; flex-direction:column; justify-content:space-between; border:1px solid rgba(255,255,255,.12); background:radial-gradient(circle at 88% 18%,rgba(221,185,104,.2),transparent 30%),linear-gradient(145deg,#214b3c,#173b31); color:#fff; }
-.about-mission-panel h2 { position:relative; z-index:1; max-width:none; margin-top:24px; color:#fff; font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.15rem,1.6vw,1.5rem); font-weight:400; line-height:1.4; letter-spacing:-.01em; }
+.about-mission-panel { display:flex; flex-direction:column; justify-content:flex-start; border:1px solid rgba(255,255,255,.12); background:radial-gradient(circle at 88% 18%,rgba(221,185,104,.2),transparent 30%),linear-gradient(145deg,#214b3c,#173b31); color:#fff; }
+.about-mission-panel h2 { position:relative; z-index:1; max-width:none; margin-top:24px; color:#f0d998; font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.15rem,1.6vw,1.5rem); font-weight:400; line-height:1.4; letter-spacing:-.01em; }
 .about-mission-footer { display:flex; align-items:center; gap:14px; margin-top:34px; color:rgba(255,255,255,.66); font-size:11px; letter-spacing:.04em; }
 .about-mission-footer span:first-child { display:grid; width:34px; height:34px; place-items:center; border:1px solid rgba(231,199,127,.45); border-radius:50%; color:#e7c77f; font-family:'DM Serif Display',Georgia,serif; font-size:15px; }
-.about-vision-panel { display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; border:1px solid rgba(54,89,68,.1); background:linear-gradient(150deg,#fffefa,#f8ead2); box-shadow:0 14px 36px rgba(41,59,49,.06); }
+.about-vision-panel { display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-start; border:1px solid rgba(54,89,68,.1); background:linear-gradient(150deg,#fffefa,#f8ead2); box-shadow:0 14px 36px rgba(41,59,49,.06); }
 .about-vision-orbit { position:absolute; top:30px; right:30px; display:grid; width:98px; height:98px; place-items:center; border:1px solid rgba(169,141,75,.3); border-radius:50%; color:#987939; }
 .about-vision-orbit::before,.about-vision-orbit::after { position:absolute; border:1px solid rgba(169,141,75,.18); border-radius:50%; content:""; }
 .about-vision-orbit::before { inset:9px; }
 .about-vision-orbit::after { inset:-10px; border-style:dashed; animation:orbit-ring-spin 36s linear infinite; }
-.about-vision-panel h2 { max-width:none; margin-top:18px; color:#214638; font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.15rem,1.6vw,1.5rem); font-weight:400; line-height:1.4; }
+.about-vision-panel h2 { max-width:none; margin-top:18px; color:#846728; font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.15rem,1.6vw,1.5rem); font-weight:400; line-height:1.4; }
 .about-vision-panel > p { max-width:none; margin-top:12px; color:#647269; font-size:13px; line-height:1.6; }
 .about-principles-strip { margin-top:38px; }
 .about-principle { border-top:1px solid rgba(33,70,56,.18); padding:15px 3px 4px; }
@@ -972,9 +972,20 @@ main .sanctum-story-philosophy p { color:rgba(255,255,255,.8)!important; }
 .sanctum-story-bridge-title { margin-bottom:9px!important; color:#214638!important; font-size:13px!important; font-weight:700!important; }
 .sanctum-story-bridge-list { display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; }
 .sanctum-story-bridge-list li { border:1px solid rgba(100,131,109,.2); border-radius:999px; padding:8px 11px; background:#f2f5ef; color:#365944; font-size:11px; font-weight:700; }
-.sanctum-story-mission-vision { gap:12px; }
-.sanctum-story-statement { border:1px solid rgba(33,70,56,.1); border-radius:18px; padding:clamp(22px,3vw,32px); background:#eaf0e7; }
-.sanctum-story-statement h3 { max-width:20ch; margin-top:12px; color:#214638; font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.35rem,2.2vw,1.85rem); font-weight:500; line-height:1.25; }
-.sanctum-story-vision { background:linear-gradient(145deg,#f5f2e8,#fffefa); }
+.about-mission-copy { margin-top:24px; }
+.about-mission-copy h2 { margin-top:0!important; }
+main .about-mission-copy p,main .about-vision-panel > p { margin-top:14px; color:#536258!important; font-size:16px!important; line-height:1.75!important; }
+main .about-mission-copy p { color:rgba(255,255,255,.82)!important; }
+.about-card-bottom-ornament { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:13px; margin-top:auto; padding-top:28px; }
+.about-card-bottom-ornament::before,.about-card-bottom-ornament::after { height:1px; content:""; }
+.about-card-bottom-ornament > span { display:grid; width:34px; height:34px; place-items:center; border:1px solid currentColor; border-radius:50%; }
+.mission-ornament { color:#e7c77f; }
+.mission-ornament::before,.mission-ornament::after { background:linear-gradient(90deg,transparent,rgba(231,199,127,.48)); }
+.mission-ornament::after { transform:scaleX(-1); }
+.mission-ornament > span { box-shadow:0 0 0 5px rgba(231,199,127,.07); }
+.vision-ornament { color:#9a7b3d; }
+.vision-ornament::before,.vision-ornament::after { background:linear-gradient(90deg,transparent,rgba(154,123,61,.36)); }
+.vision-ornament::after { transform:scaleX(-1); }
+.vision-ornament > span { background:rgba(255,255,255,.5); box-shadow:0 0 0 5px rgba(154,123,61,.07); }
 @media(max-width:800px) { .sanctum-story-philosophy { grid-template-columns:1fr; gap:20px; }.sanctum-story-beliefs { gap:0 16px; } }
-@media(max-width:600px) { .sanctum-story-inner { gap:16px; }.sanctum-story-heading { margin-bottom:4px; }.sanctum-story-lead { font-size:15px!important; }.sanctum-story-pair,.sanctum-story-beliefs,.sanctum-story-quotes { grid-template-columns:1fr; }.sanctum-story-pair { gap:12px; }.sanctum-story-philosophy { padding:23px 20px; }.sanctum-story-beliefs { gap:0; }.sanctum-story-quotes { gap:12px; margin-top:12px; }.sanctum-story-card,.sanctum-story-statement { border-radius:14px; padding:22px 19px; } }
+@media(max-width:600px) { .sanctum-story-inner { gap:16px; }.sanctum-story-heading { margin-bottom:4px; }.sanctum-story-lead { font-size:15px!important; }.sanctum-story-pair,.sanctum-story-beliefs,.sanctum-story-quotes { grid-template-columns:1fr; }.sanctum-story-pair { gap:12px; }.sanctum-story-philosophy { padding:23px 20px; }.sanctum-story-beliefs { gap:0; }.sanctum-story-quotes { gap:12px; margin-top:12px; }.sanctum-story-card { border-radius:14px; padding:22px 19px; } }
