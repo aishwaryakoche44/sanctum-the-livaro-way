@@ -346,6 +346,92 @@ function App() {
       </div>
      </section>
 
+     <section className="sanctum-story-section" aria-labelledby="sanctum-story-title">
+      <div className="sanctum-story-inner mx-auto max-w-7xl px-5 lg:px-8">
+       <header className="sanctum-story-heading scroll-reveal">
+        <Eyebrow>The meaning behind our name</Eyebrow>
+        <h2 id="sanctum-story-title">SANCTuM — The LivaRo Way</h2>
+        <p className="sanctum-story-tagline">A Sacred Place. A Lifetime Companion.</p>
+        <p className="sanctum-story-lead">Not just a home. Not just healthcare. A family of professional care, compassion and lifelong companionship.</p>
+       </header>
+
+       <div className="sanctum-story-pair">
+        <article className="sanctum-story-card scroll-reveal">
+         <span className="sanctum-story-label">Our name</span>
+         <h3>The Meaning of SANCTuM</h3>
+         <p>SANCTuM means a sacred place — a sanctuary of trust, comfort, dignity and peace.</p>
+         <p>For every human being, the most sacred place is home — where memories live, love grows, parents feel secure and families remain connected, where ‘u’ lies safe in SANCTuM.</p>
+         <p>SANCTuM was born from the belief that compassionate, comprehensive healthcare and human companionship should reach this sacred place itself.</p>
+        </article>
+        <article className="sanctum-story-card sanctum-story-livaro scroll-reveal">
+         <span className="sanctum-story-label">Our philosophy</span>
+         <h3>The LivaRo Way</h3>
+         <p>Liva represents Life, Vitality, Energy and Completeness.</p>
+         <p>Ro reflects roots and foundations of life in Sanskrit interpretation, and tranquility and peace of mind in Scandinavian usage.</p>
+         <p className="sanctum-story-emphasis">Living life fully, rooted in care, with complete peace of mind.</p>
+         <p>SANCTuM — The LivaRo Way is our philosophy of bringing dignity, comfort, trust and tranquility to the sacred place called home.</p>
+        </article>
+       </div>
+
+       <article className="sanctum-story-philosophy scroll-reveal">
+        <div className="sanctum-story-philosophy-intro">
+         <span className="sanctum-story-label">How we care</span>
+         <h3>Our Philosophy</h3>
+         <p>We enter your home not merely as healthcare providers, but as companions, caregivers and an extension of your family.</p>
+         <p>Our care combines professional excellence, modern medical science, empathy, affection, kindness, dignity and emotional security.</p>
+        </div>
+        <div>
+         <ul className="sanctum-story-beliefs">
+          <li>Ageing is not a medical condition; it deserves respect, dignity and love.</li>
+          <li>The greatest pain of old age is often feeling forgotten despite a lifetime of contribution.</li>
+          <li>Every elderly person carries a library of wisdom that deserves to be heard.</li>
+          <li>Care is more than medicines; it is listening, understanding and genuinely caring.</li>
+          <li>Loneliness is one of the silent challenges of society. Sometimes, a conversation matters as much as a prescription.</li>
+          <li>Dignity should never retire. Growing older should never mean becoming invisible.</li>
+          <li>Every senior deserves three things: to be respected, to be heard and to be loved.</li>
+         </ul>
+         <div className="sanctum-story-quotes">
+          <p>“We cannot add years to every life, but we can add life to every year.”</p>
+          <p>“Because love and care should never depend on distance.”</p>
+         </div>
+        </div>
+       </article>
+
+       <div className="sanctum-story-pair sanctum-story-purpose">
+        <article className="sanctum-story-card scroll-reveal">
+         <span className="sanctum-story-label">Why we exist</span>
+         <h3>Why SANCTuM Exists</h3>
+         <p>Advanced age, frailty, chronic and respiratory illnesses, post-critical-care recovery, post-operative rehabilitation, mobility limitations, loneliness, financial challenges and children living far away can make continuous care at home difficult.</p>
+         <p className="sanctum-story-bridge-title">SANCTuM becomes a bridge between:</p>
+         <ul className="sanctum-story-bridge-list">
+          <li>Home and Healthcare</li>
+          <li>Family and Professional Care</li>
+          <li>Medicine and Compassion</li>
+         </ul>
+        </article>
+        <article className="sanctum-story-card sanctum-story-livaro scroll-reveal">
+         <span className="sanctum-story-label">Care beyond hospital walls</span>
+         <h3>Our Promise</h3>
+         <p>SANCTuM does not replace hospitals, which remain essential for emergencies, surgeries and critical interventions.</p>
+         <p>We extend appropriate, professional and evidence-based care beyond hospital walls through home healthcare, elder care, rehabilitation, chronic disease management, palliative support, emotional care and companionship.</p>
+        </article>
+       </div>
+
+       <div className="sanctum-story-pair sanctum-story-mission-vision">
+        <article className="sanctum-story-statement scroll-reveal">
+         <span className="sanctum-story-label">Our mission</span>
+         <h3>Care that preserves dignity and independence.</h3>
+         <p>To extend compassionate, evidence-based, holistic healthcare beyond hospital walls, preserving dignity, independence and quality of life through professional medical care, rehabilitation, companionship and family-centred support at home.</p>
+        </article>
+        <article className="sanctum-story-statement sanctum-story-vision scroll-reveal">
+         <span className="sanctum-story-label">Our vision</span>
+         <h3>A world where every home receives compassionate care.</h3>
+         <p>A world where no elder feels abandoned, no patient feels helpless, no family feels alone, and every home receives compassionate, dignified and professional care.</p>
+        </article>
+       </div>
+      </div>
+     </section>
+
      <section className="about-promise-section" aria-label="Our promise">
       <div className="about-promise-content mx-auto max-w-7xl px-5 lg:px-8">
        <div className="about-promise-heading"><Eyebrow light>Our promise</Eyebrow><h2>SANCTuM — The Five Pillars of Our Promise</h2><p>What guides every interaction</p></div>
